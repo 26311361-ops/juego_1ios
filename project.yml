@@ -1,0 +1,16 @@
+name: MiApp
+options:
+  bundleIdPrefix: com.juego
+targets:
+  MiApp:
+    type: application
+    platform: iOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: MiApp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.juego.cachilaconquistadevanesa
+        INFOPLIST_FILE: MiApp/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.0"
